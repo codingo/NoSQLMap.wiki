@@ -1,6 +1,6 @@
 The best way to obtain NoSQLMap is by cloning the Git repository:
 
-## `git clone https://github.com/tcstool/NoSQLMap.git`
+`git clone https://github.com/tcstool/NoSQLMap.git`
 
 
 NoSQLMap is developed in Python 2.7.  The requirements for running NoSQLMap will vary depending on the use case, but to use all of the features of the tool the following will need to be installed (most will be installed by default):
