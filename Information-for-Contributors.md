@@ -14,13 +14,15 @@ As of August 2017 version numbering has changed to the following standard:
   <tbody>
     <tr>
       <td>MAJOR</td>
-      <td>MINOR</td>
-      <td>REVISION</td>
+      <td>Usually many new features or changes to the underlying UI or code base.</td>
     </tr>
     <tr>
-      <td>Usually many new features or changes to the underlying UI or code base.</td>
+      <td>MINOR</td>
       <td>MINOR is a minor release (perhaps some new features) on a previous major release</td>
-      <td>REVISION is usually a fix for a previous minor release (no new functionality), and BUILDNUMBER is incremented for each latest build of a revision.</td>
+    </tr>
+    <tr>
+      <td>REVISION</td>
+      <td>REVISION is usually a fix for a previous minor release (no new functionality)</td>
     </tr>
   </tbody>
 </table>
