@@ -1,4 +1,31 @@
-# Branching
+# Version numbering
+
+As of August 2017 version numbering has changed to the following standard:
+
+> MAJOR.MINOR.REVISION
+
+<table>
+  <thead>
+    <tr>
+      <th>Instance</th>
+      <th>Description, Instructions, Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MAJOR</td>
+      <td>MINOR</td>
+      <td>REVISION</td>
+    </tr>
+    <tr>
+      <td>Usually many new features or changes to the underlying UI or code base.</td>
+      <td>MINOR is a minor release (perhaps some new features) on a previous major release</td>
+      <td>REVISION is usually a fix for a previous minor release (no new functionality), and BUILDNUMBER is incremented for each latest build of a revision.</td>
+    </tr>
+  </tbody>
+</table>
+
+# Branch naming and workflow
 
 Branching follows the following standard, preserved below but originally cloned from @digitaljhelms ([original source](https://gist.github.com/digitaljhelms/4287848)).
 
