@@ -5,4 +5,4 @@ Inspired by [SQLMap](https://github.com/sqlmapproject/) NoSQLMap is an open sour
 # How do I execute NoSQLMap?
 After cloning the repository and installing the required dependencies you can enter a terminal window, navigate to your local NoSQLMap directory and enter:
 
-> python sqlmap.py
+> python nosqlmap.py
